@@ -12,5 +12,4 @@ google-glog
 ```
 #### build
 ```
-cmake -DCPU_ONLY=on ..
-```
+cmake -DBLAS=Open -DCPU_ONLY=on -DUSE_OPENCV=off -DCMAKE_BUILD_TYPE=Debug ..```
