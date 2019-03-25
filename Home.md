@@ -1,7 +1,7 @@
 Welcome to the caffe wiki!
 
 see the [docker file](https://github.com/BVLC/caffe/blob/master/docker/cpu/Dockerfile)
-
+Use this branch https://github.com/fengggli/caffe/tree/fengggli-archlinux-cpuonly
 ## Arch CPU only
 #### packages
 ```
