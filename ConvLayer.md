@@ -38,3 +38,9 @@ void ConvolutionLayer<Dtype>::Forward_cpu(const vector<Blob<Dtype>*>& bottom,
 ```
 Question: can those be launched together?
 
+5. Dimension analysis:
+ * W is simple:  is pre-allocated: has shape Fx(C*HH*WW)
+ * x_col is preallocated: shape (C*HH*WW)x(H'*W'), where H' and W' are the output spatial dimension
+ * output will be  Fx(H'*W')
+
+6. make_transpose can just be another dgemm func? (This way we could have advantage over caffe per-img version)
