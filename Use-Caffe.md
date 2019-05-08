@@ -37,6 +37,8 @@ init_net + N*[forward+backward]
 [visualization](http://ethereon.github.io/netscope/#/gist/e93ef59ef6d094aefb8073c69fee48f9)
 2. AlexNet, [gist](https://gist.github.com/fengggli/d33e41d835dcc707497012e40e1917ee),
 [visualization](http://ethereon.github.io/netscope/#/gist/d33e41d835dcc707497012e40e1917ee)
+3. ResNet, [gist](https://gist.github.com/fengggli/1664faaa1343883e79cc93829efc2b62),
+[visualization](http://ethereon.github.io/netscope/#/gist/1664faaa1343883e79cc93829efc2b62)
 
 #### Referenes
 1. https://sites.google.com/site/deeplearningcvpr2014/
