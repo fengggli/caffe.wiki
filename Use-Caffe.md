@@ -1,11 +1,21 @@
-1. https://sites.google.com/site/deeplearningcvpr2014/
-2. http://neuralnetworksanddeeplearning.com/index.html
-3. [An example of resnet10](https://github.com/cvjena/cnn-models/blob/master/ResNet_preact/ResNet10_cvgj/train.prototxt)
-4. [Kaiming's caffe script]()
-  * In the readme file, there is a visualization (http://ethereon.github.io/netscope/#/gist/db945b393d40bfa26006)
-5. [command line usage](http://caffe.berkeleyvision.org/tutorial/interfaces.html)
+#### Step By Step
+1. mkdir build and follow the other document to build caffe 
+2. get data
+```
+cd data/mnist/
+./get_mnist.sh
+```
 
-#### Steps
+3. then create caffe format 
+```
+./examples/mnist/create_mnist.sh
+```
+4. Run test
+```
+build/tools/caffe  time -model examples/mnist/lenet_train_test.prototxt -iterations 10
+```
+
+#### Steps from (https://sites.google.com/site/deeplearningcvpr2014/)
 1. Convert the data to Caffe-format
  * leveldb, hdf5/.mat, list of images, LMDB, etc.
 2. Write a Network Definition
@@ -17,4 +27,11 @@
  * caffe/examples/mnist,cifar10,imagenet
  * caffe/tools/*.bin
 
-```
+
+#### Referenes
+1. https://sites.google.com/site/deeplearningcvpr2014/
+2. http://neuralnetworksanddeeplearning.com/index.html
+3. [An example of resnet10](https://github.com/cvjena/cnn-models/blob/master/ResNet_preact/ResNet10_cvgj/train.prototxt)
+4. [Kaiming's caffe script]()
+  * In the readme file, there is a visualization (http://ethereon.github.io/netscope/#/gist/db945b393d40bfa26006)
+5. [command line usage](http://caffe.berkeleyvision.org/tutorial/interfaces.html)
