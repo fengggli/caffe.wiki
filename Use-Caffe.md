@@ -39,6 +39,8 @@ init_net + N*[forward+backward]
 [visualization](http://ethereon.github.io/netscope/#/gist/d33e41d835dcc707497012e40e1917ee)
 3. ResNet, [gist](https://gist.github.com/fengggli/1664faaa1343883e79cc93829efc2b62),
 [visualization](http://ethereon.github.io/netscope/#/gist/1664faaa1343883e79cc93829efc2b62)
+4. Simple Resnet, [gist](https://gist.github.com/fengggli/64b013d6fee840473edc1a9a444e22ca)
+[visualization](http://ethereon.github.io/netscope/#/gist/64b013d6fee840473edc1a9a444e22ca)
 
 #### Referenes
 1. https://sites.google.com/site/deeplearningcvpr2014/
