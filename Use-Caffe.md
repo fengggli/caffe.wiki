@@ -1,6 +1,6 @@
 #### Step By Step
 1. mkdir build and follow the other document to build caffe 
-2. get data
+2. get data (cifar10 is similar but requires opencv)
 ```
 cd data/mnist/
 ./get_mnist.sh
@@ -13,6 +13,9 @@ cd data/mnist/
 4. Run test
 ```
 build/tools/caffe  time -model examples/mnist/lenet_train_test.prototxt -iterations 10
+
+## for cifar10
+build/tools/caffe time -model examples/cifar10/cifar10_quick.prototxt
 ```
 
 #### Steps from (https://sites.google.com/site/deeplearningcvpr2014/)
