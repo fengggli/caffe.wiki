@@ -30,6 +30,11 @@ build/tools/caffe time -model examples/cifar10/cifar10_quick.prototxt
  * caffe/examples/mnist,cifar10,imagenet
  * caffe/tools/*.bin
 
+#### Model
+1. LeNet, [gist](https://gist.github.com/fengggli/e93ef59ef6d094aefb8073c69fee48f9) ,
+[visualization](http://ethereon.github.io/netscope/#/gist/e93ef59ef6d094aefb8073c69fee48f9)
+2. AlexNet, [gist](https://gist.github.com/fengggli/d33e41d835dcc707497012e40e1917ee),
+[visualization](http://ethereon.github.io/netscope/#/gist/d33e41d835dcc707497012e40e1917ee)
 
 #### Referenes
 1. https://sites.google.com/site/deeplearningcvpr2014/
