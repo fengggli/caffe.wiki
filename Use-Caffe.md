@@ -17,6 +17,8 @@ build/tools/caffe  time -model examples/mnist/lenet_train_test.prototxt -iterati
 ## for cifar10
 build/tools/caffe time -model examples/cifar10/cifar10_quick.prototxt
 ```
+4. tools/caffe.cpp shows how caffe time measure the time, same as mine c++ code actually.
+init_net + N*[forward+backward]
 
 #### Steps from (https://sites.google.com/site/deeplearningcvpr2014/)
 1. Convert the data to Caffe-format
