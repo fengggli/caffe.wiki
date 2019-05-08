@@ -3,6 +3,7 @@
 3. [An example of resnet10](https://github.com/cvjena/cnn-models/blob/master/ResNet_preact/ResNet10_cvgj/train.prototxt)
 4. [Kaiming's caffe script]()
   * In the readme file, there is a visualization (http://ethereon.github.io/netscope/#/gist/db945b393d40bfa26006)
+5. [command line usage](http://caffe.berkeleyvision.org/tutorial/interfaces.html)
 
 #### Steps
 1. Convert the data to Caffe-format
