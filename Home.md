@@ -12,7 +12,7 @@ google-glog
 ```
 #### build
 ```
-cmake -DBLAS=Open -DCPU_ONLY=on -DUSE_OPENCV=off -DCMAKE_BUILD_TYPE=Debug ..
+cmake -DBLAS=mkl ..
 ```
 
 
