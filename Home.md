@@ -13,3 +13,6 @@ google-glog
 #### build
 ```
 cmake -DBLAS=Open -DCPU_ONLY=on -DUSE_OPENCV=off -DCMAKE_BUILD_TYPE=Debug ..```
+
+
+https://software.intel.com/en-us/articles/comparison-between-intel-optimized-caffe-and-vanilla-caffe-by-intel-vtune-amplifier
