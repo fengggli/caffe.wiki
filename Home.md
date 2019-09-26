@@ -15,5 +15,6 @@ google-glog
 cmake -DBLAS=mkl ..
 ```
 
-
-https://software.intel.com/en-us/articles/comparison-between-intel-optimized-caffe-and-vanilla-caffe-by-intel-vtune-amplifier
+#### with intel-caffe
+1. https://software.intel.com/en-us/articles/comparison-between-intel-optimized-caffe-and-vanilla-caffe-by-intel-vtune-amplifier
+2. need to turn off conda path
