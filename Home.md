@@ -19,6 +19,17 @@ cmake -DBLAS=mkl ..
 1. https://software.intel.com/en-us/articles/comparison-between-intel-optimized-caffe-and-vanilla-caffe-by-intel-vtune-amplifier
 2. need to turn off conda path
 
+#### in sievert
+1. build
+```
+cmake -DBLAS=mkl -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=on -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc ..
+```
+ 
+2. run
+```
+LD_LIBRARY_PATH="external/mkl/mklml_lnx_2019.0.1.20180928/lib/:$LD_LIBRARY_PATH" OMP_NUM_THREADS=2 build_release_icc/tools/caffe -engine="MKL2017" time -model models/resnet_simple/resnet_cifar.prototxt -iterations=10
+```
+
 #### In stampde
 Note: 
 1. I could refer to http://www.andrewjanowczyk.com/installing-caffe-on-the-ohio-super-computing-osc-ruby-cluster/
